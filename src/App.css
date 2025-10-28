@@ -1,0 +1,162 @@
+:root {
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: #f6f6f6;
+}
+
+.app {
+  max-width: 640px;
+  margin: 64px auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px 28px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.row {
+  margin-top: 20px;
+  display: grid;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.input {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.input:hover {
+  border-color: #f5856f;
+  box-shadow: 0 10px 50px rgba(0, 0, 0, 0.05);
+}
+
+.input:focus {
+  border-color: #6366f1;
+  box-shadow: 0px 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.ghost {
+  color: #9ca3aff5;
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  width: auto;
+  max-width: max-content;
+  justify-self: center;
+  border: none;
+  border-color: #000;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.btn:hover {
+  opacity: 0.95;
+}
+
+.list {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  background: #fafafc;
+  border: 1px solid #efe7eb;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.item.done {
+  opacity: 0.7;
+}
+
+.item.done .label span {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.delete {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  color: #ef4444;
+}
+
+.delete:hover {
+  transform: scale(1.1);
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0 4px;
+}
+
+.filter-btn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #3b5f99;
+  cursor: pointer;
+  transition: all 0.45s ease;
+}
+
+.filter-btn:hover {
+  background: #f9fafb;
+}
+
+.filter-btn.is-active {
+  background: #e2e3fe;
+  border-color: #6366f1;
+  color: #1c184d;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.subtitle {
+  font-size: 14px;
+}
+
+.glass-bar {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 16px;
+  border-radius: 30px;
+
+  background: rgba(99, 102, 241, 0.1);
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.glass-bar:hover {
+  box-shadow: 0 0 10px #3b5f99;
+  transition: all 0.25s ease;
+}
+
+.glass-bar .subtitle {
+  margin: 0;
+  line-height: 1.2;
+}
